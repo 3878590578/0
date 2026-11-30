@@ -12,6 +12,24 @@
       "indexs": 1,
       "filterable": 1
     },
+{
+  "key": "mgzy",
+  "name": "芒果资源",
+  "type": 1,
+  "api": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}, 
+{
+  "key": "jjzyapi",
+  "name": "吉吉资源",
+  "type": 1,
+  "api": "https://caiji.jjzyapi.com/api.php/provide/vod/at/xml/",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+},
 		{
   "key": "juliang",
   "name": "巨量影视",
@@ -75,15 +93,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "小灯塔科学",
-      "name": "🌏小灯塔科学",
-      "type": 1,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+		
     {
       "key": "说明",
       "name": "⚠️使用说明",
