@@ -40,6 +40,24 @@
   "filterable": 1
 },
     {
+      "key": "dytt",
+      "name": "电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+{
+  "key": "iqiyizyapi",
+  "name": "爱奇艺资源",
+  "type": 1,
+  "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+},
+    {
       "key": "haiwaikan",
       "name": "海外看",
       "type": 1,
@@ -189,15 +207,6 @@
       "name": "🍀360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "dytt",
-      "name": "🍀电影天堂",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
