@@ -34,7 +34,7 @@
   "key": "juliang",
   "name": "巨量影视",
   "type": 1,
-  "api": "https://api.juliang.live/api/provide/vod/from/jlplayer/at/xml/",
+  "api": "https://api.juliang.live/api/provide/vod/at/xml/",
   "searchable": 1,
   "quickSearch": 1,
   "filterable": 1
